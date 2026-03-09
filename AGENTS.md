@@ -92,7 +92,10 @@ const CPU_JUMP_MAX_MS = 6000   // CPU random jump interval (max)
 
 ## Recent Changes (as of Mar 2026)
 
+<<<<<<< HEAD
 - ✅ Added hardcoded fallback for Supabase Anon Key in `lib/supabase.js` so `.env.local` is no longer required to play multiplayer mode.
+=======
+>>>>>>> miteddy/main
 - ✅ Race format: 20 jumps to goal (replaced 3-min timer)
 - ✅ Race track UI with animated kangaroo avatars
 - ✅ CPU opponent for solo play
