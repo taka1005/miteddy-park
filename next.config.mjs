@@ -1,5 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: 'export',
+  basePath: '/miteddy-park',
+  images: {
+    unoptimized: true,
+  },
   // Exclude TF.js and PeerJS from server-side bundling (client-only via dynamic import)
   serverExternalPackages: [
     '@tensorflow/tfjs',
