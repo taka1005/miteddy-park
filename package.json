@@ -1,6 +1,7 @@
 {
   "name": "miteddy-park",
   "version": "0.1.0",
+  "homepage": "https://pages.github.mit.edu/taka1005/miteddy-park/",
   "private": true,
   "scripts": {
     "dev": "next dev --webpack --experimental-https",
