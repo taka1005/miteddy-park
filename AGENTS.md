@@ -9,7 +9,8 @@ This file is for AI assistants (Gemini, Claude, Copilot, etc.) to quickly unders
 > **You MUST follow these rules every session:**
 >
 > 1. **Read this file first** before making any changes.
-> 2. **After completing any work**, update the two sections below:
+> 2. **Check for remote updates** by running `git pull miteddy main` before starting any work to ensure you have the latest changes from other contributors.
+> 3. **After completing any work**, update the two sections below:
 >    - `## Recent Changes` — add a new bullet with date + what changed
 >    - `## TODOs / Known Issues` — check off completed items, add new ones if found
 > 3. **Commit the updated AGENTS.md** along with your code changes:
