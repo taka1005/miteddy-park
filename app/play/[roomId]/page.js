@@ -2,9 +2,14 @@ import { Suspense } from 'react'
 import PlayClient from './PlayClient'
 
 export async function generateStaticParams() {
-  // For static export, we need to define at least one valid roomId.
-  // In a real app, you might fetch this from a database, or use a placeholder.
-  return [{ roomId: 'default' }]
+  // Pre-render common room IDs to avoid 404s on static hosting.
+  return [
+    { roomId: 'default' },
+    { roomId: 'swings-1' },
+    { roomId: 'swings-2' },
+    { roomId: 'swings-3' },
+    { roomId: 'swings-4' }
+  ]
 }
 
 export const dynamic = 'force-static'

@@ -25,6 +25,7 @@ export default function Home() {
           <p className="text-cyan-200 text-xl">
             Jump, play &amp; sweat with friends!
           </p>
+          <p className="text-white/30 text-xs">v1.1-fixed-paths</p>
         </div>
 
         {/* Name entry card */}
