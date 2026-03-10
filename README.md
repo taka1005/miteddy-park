@@ -1,7 +1,5 @@
 # 🌳 MIT Teddy Virtual Park
 
-# 🌳 MIT Teddy Virtual Park
-
 **MIT Teddy Virtual Park** is a web-based, interactive active-learning platform designed for children. Our vision is to create a safe, engaging "virtual park" where kids can meet friends, play physically engaging games using their camera, and learn new skills (such as bilingual vocabulary) in a fun, movement-based environment.
 
 Built as a Minimum Viable Product (MVP) for MIT 15.785 (Intro to Product Management), Spring 2026.
