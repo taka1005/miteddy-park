@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[57121,[],""]
+3:I[74581,[],""]
+:HL["/miteddy-park/_next/static/css/ca10b2c02808e6c6.css","style"]
+0:{"buildId":"lDhRZDhPyG9742wTbTwm7","rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/miteddy-park/_next/static/css/ca10b2c02808e6c6.css","precedence":"next"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"__variable_0a946e __variable_ca589e antialiased","suppressHydrationWarning":true,"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]}]]}],"loading":null,"isPartial":false}

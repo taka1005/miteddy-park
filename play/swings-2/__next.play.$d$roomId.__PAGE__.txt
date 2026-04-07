@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:"$Sreact.suspense"
+3:I[53729,["470","static/chunks/470-761de2a27437145c.js","148","static/chunks/app/play/%5BroomId%5D/page-f3b46a8a59e87db3.js"],"default"]
+4:I[90484,[],"OutletBoundary"]
+0:{"buildId":"lDhRZDhPyG9742wTbTwm7","rsc":["$","$1","c",{"children":[["$","$2",null,{"fallback":["$","div",null,{"className":"min-h-screen bg-gray-950 flex items-center justify-center","children":["$","div",null,{"className":"text-white text-2xl animate-pulse","children":"🌳 Loading park..."}]}],"children":["$","$L3",null,{"roomId":"swings-2"}]}],null,["$","$L4",null,{"children":["$","$2",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
