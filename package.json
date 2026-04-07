@@ -1,13 +1,13 @@
 {
   "name": "miteddy-park",
   "version": "0.1.0",
-  "homepage": "https://pages.github.mit.edu/taka1005/miteddy-park/",
+  "homepage": "https://taka1005.github.io/miteddy-park/",
   "private": true,
   "scripts": {
     "dev": "next dev --webpack --experimental-https",
     "build": "next build --webpack",
     "predeploy": "npm run build && cp out/index.html out/404.html",
-    "deploy": "gh-pages -r https://github.mit.edu/taka1005/miteddy-park.git -d out -t --nojekyll",
+    "deploy": "gh-pages -r https://github.com/taka1005/miteddy-park.git -d out -t --nojekyll",
     "start": "next start",
     "lint": "eslint"
   },

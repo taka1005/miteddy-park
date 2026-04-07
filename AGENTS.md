@@ -2,9 +2,9 @@
 
 This file tracks major setup and configuration changes to ensure consistency across sessions.
 
-## 2026-03-09: GitHub Pages Deployment (MIT Enterprise)
+## GitHub Pages Deployment
 
-Successfully deployed the Next.js application to MIT's GitHub Enterprise Pages.
+Successfully deployed the Next.js application to GitHub Pages.
 
 > **You MUST follow these rules every session:**
 >
@@ -22,10 +22,10 @@ Successfully deployed the Next.js application to MIT's GitHub Enterprise Pages.
 
 ### Key Configurations
 
-- **Target URL**: `https://github.mit.edu/pages/taka1005/miteddy-park/`
+- **Target URL**: `https://taka1005.github.io/miteddy-park/`
 - **Next.js Config**:
   - `output: 'export'` for static hosting.
-  - `basePath: '/pages/taka1005/miteddy-park'`: Required to match the MIT Enterprise URL structure.
+  - `basePath: '/miteddy-park'`: Required to match the GitHub Pages URL structure.
   - `trailingSlash: true`: Ensures consistent path resolution.
 - **Deployment Strategy**:
   - Switched from GitHub Actions to the `gh-pages` npm package due to "Actions" tab being disabled.
@@ -126,5 +126,5 @@ const CPU_JUMP_MAX_MS = 6000   // CPU random jump interval (max)
 
 ```bash
 git push miteddy main
-# remote: https://github.mit.edu/taka1005/miteddy-park.git
+# remote: https://github.com/taka1005/miteddy-park.git
 ```

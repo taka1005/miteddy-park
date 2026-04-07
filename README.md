@@ -7,8 +7,8 @@ Built as a Minimum Viable Product (MVP) for MIT 15.785 (Intro to Product Managem
 ---
 
 ## 🚀 Live Demo
-The application is live and can be accessed by anyone within the MIT network:
-👉 **[https://github.mit.edu/pages/taka1005/miteddy-park/](https://github.mit.edu/pages/taka1005/miteddy-park/)**
+The application is live and can be accessed by anyone:
+👉 **[https://taka1005.github.io/miteddy-park/](https://taka1005.github.io/miteddy-park/)**
 
 *Feel free to share this link with classmates and friends to try out the Virtual Park together!*
 
@@ -42,7 +42,7 @@ The Virtual Park is designed with multiple thematic "spots" (play areas), each o
 | Layer | Tech |
 |---|---|
 | Framework | Next.js 16 (App Router) |
-| Deployment | GitHub Pages (MIT Enterprise) |
+| Deployment | GitHub Pages |
 | Pose Detection | TensorFlow.js + MoveNet SINGLEPOSE_LIGHTNING |
 | P2P Video & Data | PeerJS (WebRTC) |
 | Room Presence | Supabase Realtime (Presence) |
@@ -104,7 +104,7 @@ public/            # Static assets
 
 ## 🔗 Repository
 
-- **GitHub (MIT):** [https://github.mit.edu/taka1005/miteddy-park](https://github.mit.edu/taka1005/miteddy-park)
+- **GitHub:** [https://github.com/taka1005/miteddy-park](https://github.com/taka1005/miteddy-park)
 
 ---
 

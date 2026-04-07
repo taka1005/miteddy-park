@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
-  basePath: '/pages/taka1005/miteddy-park',
+  basePath: '/miteddy-park',
   trailingSlash: true,
   images: {
     unoptimized: true,
